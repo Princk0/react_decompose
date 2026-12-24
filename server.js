@@ -24,3 +24,7 @@ app.get('/api/tasks/:id', (req, res) => {
         res.status(404).json({ error: 'Task not found' });
     }
 });
+
+app.listen(3000, '0.0.0.0',() => {
+    console.log('Server is running on port 3000');
+});
